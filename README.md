@@ -109,9 +109,10 @@ The full evidence and mutation rules live in
 pre-polish blockers, exact revision, two isolated critiques, clean-room proof,
 public metadata, and final readiness gate.
 
-Current status: **`BLOCKED` pending post-polish verification.** The repository
-surface is being repaired on a review branch; the report will not claim `READY`
-until the public install and first-value journey pass.
+Current status: **`BLOCKED`.** The review branch passes its deterministic and
+rendered checks, but the canonical clone still selects placeholder `main`,
+which has no `SKILL.md`. Human merge remains required before the unchanged
+install path can pass. The report names every remaining gate and validation.
 
 No star badge appears here because stars are not product proof. No quantitative
 graph appears because this project has no reproducible benchmark yet. The
@@ -132,10 +133,14 @@ Run the standard-library test suite:
 python3 -m unittest discover -s tests -v
 ```
 
-Validate the skill with OpenAI's bundled Skill Creator validator when available:
+Validate the skill with OpenAI's bundled Skill Creator validator when available.
+Its YAML parser is a validation-only dependency:
 
 ```bash
-python3 "$HOME/.codex/skills/.system/skill-creator/scripts/quick_validate.py" .
+python3 -m venv .venv
+.venv/bin/python -m pip install 'PyYAML==6.0.3'
+.venv/bin/python \
+  "$HOME/.codex/skills/.system/skill-creator/scripts/quick_validate.py" .
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution scope and

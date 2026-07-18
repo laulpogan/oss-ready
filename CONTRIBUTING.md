@@ -18,10 +18,12 @@ bounded, or useful to a first-time maintainer.
 5. When Skill Creator is installed, run:
 
    ```bash
-   python3 "$HOME/.codex/skills/.system/skill-creator/scripts/quick_validate.py" .
+   python3 -m venv .venv
+   .venv/bin/python -m pip install 'PyYAML==6.0.3'
+   .venv/bin/python \
+     "$HOME/.codex/skills/.system/skill-creator/scripts/quick_validate.py" .
    ```
 
 Pull requests should state the visitor problem, evidence, change, and validation.
 Do not add badges, screenshots, graphs, or public claims without a current source
 and a named maintainer.
-
