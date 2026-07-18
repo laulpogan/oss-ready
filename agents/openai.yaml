@@ -1,0 +1,4 @@
+interface:
+  display_name: "OSS Ready"
+  short_description: "Make an OSS repository credible, adoptable, and market-ready"
+  default_prompt: "Critique this repository as an anonymous OSS adoption surface, verify the real first-value path, and recommend evidence-backed fixes without publishing anything until a human approves."

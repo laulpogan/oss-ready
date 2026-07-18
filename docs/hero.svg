@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">The oss-ready evidence route</title>
+  <desc id="desc">A four-stage route from context lock to blind visitor, evidence audit, and human readiness decision.</desc>
+  <rect width="1200" height="420" fill="#07131f"/>
+  <path d="M118 206 C250 94 340 318 470 206 S690 94 810 206 S1020 318 1090 206" fill="none" stroke="#3f91a2" stroke-width="3"/>
+  <path d="M118 206 C250 94 340 318 470 206 S690 94 810 206 S1020 318 1090 206" fill="none" stroke="#8fc8d2" stroke-width="1" stroke-dasharray="6 10" opacity=".65"/>
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="70" y="62" fill="#f5f7f8" font-size="30" font-weight="700">One revision. Two isolated reads. One honest decision.</text>
+    <text x="70" y="94" fill="#9eb3c3" font-size="17">The public journey is the interface.</text>
+
+    <g transform="translate(118 206)">
+      <circle r="34" fill="#b76e28" stroke="#f4cf9e" stroke-width="2"/>
+      <text x="0" y="7" text-anchor="middle" fill="#fff" font-size="20" font-weight="800">01</text>
+      <text x="-48" y="68" fill="#f5f7f8" font-size="18" font-weight="700">Lock context</text>
+      <text x="-48" y="94" fill="#9eb3c3" font-size="14">Audience + first value</text>
+    </g>
+
+    <g transform="translate(470 206)">
+      <circle r="34" fill="#1f4f78" stroke="#8fc8d2" stroke-width="2"/>
+      <text x="0" y="7" text-anchor="middle" fill="#fff" font-size="20" font-weight="800">02</text>
+      <text x="-58" y="-66" fill="#f5f7f8" font-size="18" font-weight="700">Blind visitor</text>
+      <text x="-58" y="-40" fill="#9eb3c3" font-size="14">Public surface only</text>
+    </g>
+
+    <g transform="translate(810 206)">
+      <circle r="34" fill="#2b6f77" stroke="#9ee0d9" stroke-width="2"/>
+      <text x="0" y="7" text-anchor="middle" fill="#fff" font-size="20" font-weight="800">03</text>
+      <text x="-58" y="68" fill="#f5f7f8" font-size="18" font-weight="700">Verify evidence</text>
+      <text x="-58" y="94" fill="#9eb3c3" font-size="14">Install + links + proof</text>
+    </g>
+
+    <g transform="translate(1090 206)">
+      <circle r="42" fill="#f5f7f8" stroke="#b76e28" stroke-width="4"/>
+      <text x="0" y="-2" text-anchor="middle" fill="#07131f" font-size="13" font-weight="800">READY</text>
+      <text x="0" y="16" text-anchor="middle" fill="#6c7882" font-size="11">or BLOCKED</text>
+      <text x="-72" y="76" fill="#f5f7f8" font-size="18" font-weight="700">Human decision</text>
+      <text x="-72" y="102" fill="#9eb3c3" font-size="14">Hard gates, no score</text>
+    </g>
+
+    <line x1="70" y1="366" x2="1130" y2="366" stroke="#263746"/>
+    <text x="70" y="394" fill="#9eb3c3" font-size="14">No synthetic proof</text>
+    <text x="520" y="394" fill="#9eb3c3" font-size="14">No product changes</text>
+    <text x="1000" y="394" fill="#f4cf9e" font-size="14">Evidence wins</text>
+  </g>
+</svg>
+
