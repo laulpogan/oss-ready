@@ -314,3 +314,44 @@ class TestSkillInstructions(unittest.TestCase):
             "Badge overload",
         ):
             self.assertIn(marker, text)
+
+
+class TestPublicSurface(unittest.TestCase):
+    def test_marketing_and_trust_surfaces_exist(self) -> None:
+        for path in (
+            "README.md",
+            "PRODUCT.md",
+            "LICENSE",
+            "CONTRIBUTING.md",
+            "SECURITY.md",
+            "docs/hero.svg",
+            "docs/self-audit.md",
+        ):
+            self.assertTrue((ROOT / path).is_file(), path)
+
+    def test_readme_covers_adoption_journey(self) -> None:
+        text = (ROOT / "README.md").read_text()
+        for phrase in (
+            "Audit the repo visitors see",
+            "## Install",
+            "## Run it",
+            "## What it checks",
+            "## How it works",
+            "## Self-audit",
+            "docs/hero.svg",
+            "docs/self-audit.md",
+            "CONTRIBUTING.md",
+            "SECURITY.md",
+            "LICENSE",
+        ):
+            self.assertIn(phrase, text)
+
+    def test_readme_avoids_unproven_social_and_benchmark_proof(self) -> None:
+        text = (ROOT / "README.md").read_text().lower()
+        for forbidden in (
+            "shields.io/github/stars",
+            "star-history.com",
+            "benchmark graph",
+            "downloads/month",
+        ):
+            self.assertNotIn(forbidden, text)
