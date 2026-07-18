@@ -113,6 +113,12 @@ Then present: provenance; verdict; gate evidence; P0/P1 findings; strengths; ord
 
 Polish fixes repository presentation, not the product's whole codebase.
 
+Never add or change application code, runtime behavior, authentication,
+authorization, login, passkeys, security keys, or product promotion gates as
+repository polish. If the audit exposes a missing product capability, report it
+as a finding; do not build it unless the user separately requests that product
+change.
+
 1. Run `critique_state.py latest <root>`. Use only a complete snapshot for the same target. If none matches, run `critique` first. Treat old revision evidence as a prior to reverify, never current truth.
 2. Reinspect the surface. Classify each issue by root cause: positioning, information order, activation path, missing/false proof, trust posture, public metadata, or media quality.
 3. State the bounded file/surface plan. An explicit `polish` request authorizes relevant local edits within repository instructions. Get human approval before any broader or public action.

@@ -274,6 +274,19 @@ class TestCritiqueState(unittest.TestCase):
 
 
 class TestSkillInstructions(unittest.TestCase):
+    def test_polish_forbids_product_and_authentication_changes(self) -> None:
+        text = " ".join((SKILL_ROOT / "SKILL.md").read_text().lower().split())
+        for phrase in (
+            "application code",
+            "runtime behavior",
+            "authentication",
+            "passkeys",
+            "security keys",
+            "product promotion gates",
+            "report it as a finding",
+        ):
+            self.assertIn(phrase, text)
+
     def test_control_plane_and_mutation_contract_are_explicit(self) -> None:
         text = (SKILL_ROOT / "SKILL.md").read_text()
         for phrase in (
